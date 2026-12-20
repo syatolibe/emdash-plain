@@ -23,6 +23,9 @@ export default defineConfig({
 			MEDIA: bindings.r2({
 				name: "my-emdash-media",
 			}),
+			SESSION: bindings.kv({
+				id: "344c8df4678945789f1ab892605604ed",
+			}),
 			EMDASH_ROOMS: bindings.durableObject({
 				worker: "emdash-plain",
 				exportName: "EmDashRoom",
